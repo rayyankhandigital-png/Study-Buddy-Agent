@@ -15,6 +15,9 @@ Study Buddy AI is an intelligent educational chatbot built using **Python, Strea
 - 🗑️ **Chat Management:** Clear conversation history whenever needed.
 - 🔧 **Tool Tracking:** View which tools the AI agent uses to answer questions.
 
+## Access The UI
+https://study-buddy-agent-aubkauumobpuodnfxhuevb.streamlit.app/
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
